@@ -34,10 +34,10 @@ const STATUS_COLORS: Record<SlotStatus, string> = {
 const venues: Venue[] = [
   {
     id: 1,
-    name: 'Midnight Lounge',
-    location: '서울 강남구',
-    type: '칵테일 & 라운지',
-    rating: '4.9',
+    name: '신촌 청춘포차',
+    location: '서울 서대문구',
+    type: '가성비 실내포차',
+    rating: '4.8',
     img: imgMidnightLounge.src,
     availability: [
       'free', 'free', 'normal', 'normal', 'crowded', 'crowded', 
@@ -47,9 +47,9 @@ const venues: Venue[] = [
   },
   {
     id: 2,
-    name: 'The Craft Corner',
-    location: '서울 마포구',
-    type: '수제맥주',
+    name: '대학로 혜화 주막',
+    location: '서울 종로구',
+    type: '민속주점 & 막걸리',
     rating: '4.7',
     img: imgCraftCorner.src,
     availability: [
@@ -60,9 +60,9 @@ const venues: Venue[] = [
   },
   {
     id: 3,
-    name: 'Vintage Cellar',
-    location: '서울 용산구',
-    type: '와인 바',
+    name: '홍대 안주나라',
+    location: '서울 마포구',
+    type: '퓨전 포장마차',
     rating: '4.8',
     img: imgVintageCellar.src,
     availability: [

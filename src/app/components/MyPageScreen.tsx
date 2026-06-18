@@ -55,9 +55,9 @@ const cancelBtnStyles: Record<Status, { bg: string; text: string }> = {
 
 // 찜한 식당용 정보 사전
 const venueMeta = [
-  { id: 1, name: 'Midnight Lounge', type: '칵테일 & 라운지', location: '서울 강남구', rating: '4.9', img: imgCocktailBar.src },
-  { id: 2, name: 'The Craft Corner', type: '수제맥주', location: '서울 마포구', rating: '4.7', img: imgSeongsu.src },
-  { id: 3, name: 'Vintage Cellar', type: '와인 바', location: '서울 용산구', rating: '4.8', img: imgHannam.src },
+  { id: 1, name: '신촌 청춘포차', type: '가성비 실내포차', location: '서울 서대문구', rating: '4.8', img: imgCocktailBar.src },
+  { id: 2, name: '대학로 혜화 주막', type: '민속주점 & 막걸리', location: '서울 종로구', rating: '4.7', img: imgSeongsu.src },
+  { id: 3, name: '홍대 안주나라', type: '퓨전 포장마차', location: '서울 마포구', rating: '4.8', img: imgHannam.src },
   { id: 4, name: '이자카야 슌', type: '정통 이자카야', location: '서울 마포구', rating: '4.6', img: imgSeongsu.src },
   { id: 5, name: '한남동 단체 전용 다이닝', type: '프리미엄 안주 전문점', location: '서울 용산구', rating: '4.9', img: imgHannam.src },
 ];

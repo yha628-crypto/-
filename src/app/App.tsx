@@ -18,9 +18,9 @@ interface NewReservation {
 }
 
 const venueNames: Record<number, string> = {
-  1: 'Midnight Lounge',
-  2: 'The Craft Corner',
-  3: 'Vintage Cellar',
+  1: '신촌 청춘포차',
+  2: '대학로 혜화 주막',
+  3: '홍대 안주나라',
   4: '이자카야 슌',
   5: '한남동 단체 전용 다이닝',
 };
